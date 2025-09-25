@@ -1,0 +1,1531 @@
+* {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: baseline;
+	background: transparent;
+	font-weight: normal;
+	text-decoration: none;
+	outline: none;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+	/* overflow-x: hidden; */
+}
+
+@font-face {
+	font-family: 'ExtraBold';
+	src: url('../fonts/Montserrat-ExtraBold.woff2') format('woff2');
+	font-weight: bold;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Bold';
+	src: url('../fonts/Montserrat-Bold.woff2') format('woff2');
+	font-weight: bold;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'SemiBold';
+	src: url('../fonts/Montserrat-SemiBold.woff2') format('woff2');
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+ol,
+ul {
+	list-style: none;
+}
+
+.wrapper {
+	width: 90%;
+	margin: 0 auto;
+}
+
+
+#main {
+	width: 100%;
+	height: 93vh;
+	background: #fef7f2;
+	position: relative;
+
+}
+
+#main header {
+	width: 100%;
+	padding-top: 77px;
+	height: 50px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+}
+
+#main header h1 {}
+
+#main header h1 img {}
+
+#main header ul {
+	display: flex;
+	justify-content: space-between;
+	width: 30%;
+}
+
+#main header ul li {
+	width: 31%;
+}
+
+#main header ul li a {
+	color: #000;
+	font-size: 18px;
+	margin-top: -116px;
+
+	font-weight: 600;
+	font-family: 'Bold';
+}
+
+#main header nav {
+	display: flex;
+	justify-content: space-between;
+	width: 20%;
+}
+
+#main header nav img {}
+
+#main header nav a.button {
+	color: #fff;
+	font-size: 19px;
+	background: #2B1B12;
+	padding: 17px 48px;
+	display: inline-block;
+	border-radius: 12px;
+}
+
+#main section.spot {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+
+}
+
+#main section.spot div.left {
+	margin-top: 10%;
+	width: 50%;
+}
+
+
+
+#main section.spot div.left h1 {
+	font-weight: 800;
+	font-size: 74px;
+	width: 91%;
+	line-height: 100%;
+	font-family: 'extrabold';
+}
+
+#main section.spot div.left p {
+	margin-top: 32px;
+	font-size: 18px;
+	font-weight: 700;
+	width: 52%;
+	font-family: 'Bold';
+	line-height: 160%;
+}
+
+#main section.spot div.left a.button {
+	color: #fff;
+	margin-top: 50px;
+	font-size: 19px;
+	background: #2B1B12;
+	padding: 17px 63px;
+	display: inline-block;
+	border-radius: 12px;
+}
+
+#main section.spot div.right {
+	width: 50%;
+	margin-top: 25px;
+}
+
+#main section.spot div.right img {
+	width: 100%;
+	display: block;
+}
+
+#search {
+	position: absolute;
+	width: 100%;
+	height: 50%;
+	top: 85%;
+	padding: 8px 105px 130px 207px;
+
+
+}
+
+#search .search-bar {
+	background: #e0d2c9;
+	padding: 30px 40px;
+	border-radius: 17px;
+	display: flex;
+	gap: 41px;
+	align-items: center;
+}
+
+
+#search .search-field {
+	position: relative;
+	flex: 1;
+	background: #fff;
+}
+
+#search .search-field input {
+	width: 100%;
+	padding: 10px 35px 10px 10px;
+	border: none;
+	border-radius: 6px;
+	outline: none;
+	font-size: 18px;
+	font-weight: 700;
+	font-family: 'SemiBold';
+	color: #695346;
+	background: #FBF5F1
+}
+
+#search .search-field input ::placeholder {
+	border-radius: 10px;
+}
+
+
+#search .search-field .icon {
+	position: absolute;
+	right: 10px;
+	top: 50%;
+	transform: translateY(-50%);
+	font-size: 16px;
+	color: gray;
+}
+
+#search .search-bar button {
+	color: #fff;
+	margin-top: 0px;
+	font-size: 18px;
+	background: #2B1B12;
+	padding: 18px 62px;
+	display: inline-block;
+	border-radius: 12px;
+}
+
+
+
+#dream {
+	padding: 60px 40px;
+}
+
+#dream .wrapper {}
+
+section.dream {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+#dream section.dream div.left {
+	width: 45%;
+	flex-wrap: wrap;
+}
+
+#dream section.dream div.left img {
+	display: block;
+	width: 100%;
+	margin-top: 30%;
+}
+
+#dream section.dream div.right {
+	width: 45%;
+}
+
+#dream section.dream div.right h2 {
+	font-size: 40px;
+	font-family: 'ExtraBold';
+	width: 73%;
+	font-weight: 800;
+	line-height: 140%;
+	font-family: 'ExtraBold';
+
+}
+
+#dream section.dream div.right p {
+	font-family: 'bold';
+	font-weight: 700;
+	font-size: 18px;
+	margin-top: 30px;
+	line-height: 160%;
+	width: 47%;
+	letter-spacing: 0%;
+	font-family: 'Bold';
+	width: 72%;
+}
+
+
+#dream .dream .right .box {}
+
+#dream .dream .right .box ul {
+	margin-top: 20px;
+	display: flex;
+	justify-content: space-between;
+	width: 60%;
+}
+
+#dream .dream .right .box ul li {}
+
+#dream .dream .right .box ul li h2 {
+	color: #4f3527;
+	font-family: 'Bold';
+	font-size: 48px;
+}
+
+
+#dream .dream .right .box ul li span {
+	width: 60%;
+	font-weight: 600;
+	font-size: 18px;
+	font-family: 'SemiBold';
+	color: #4f3527;
+}
+
+#choose {
+	padding: 60px 40px;
+}
+
+#choose section.home {}
+
+#choose section.home h2 {
+	font-family: 'ExtraBold';
+	font-weight: 800;
+	font-size: 40px;
+	line-height: 140%;
+	text-align: center;
+	color: #2b1b12;
+
+}
+
+#choose section.home p {
+	text-align: center;
+	font-weight: 700;
+	font-size: 18px;
+	line-height: 160%;
+	font-family: 'Bold';
+	color: #4f3527;
+	width: 629px;
+	margin: 0 auto;
+	margin-top: 30px;
+
+}
+
+#choose section.list {
+	margin-top: 30px;
+}
+
+#choose section.list ul {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 20px;
+	flex-wrap: wrap;
+}
+
+#choose section.list ul li {
+
+	width: 275px;
+	height: 268px;
+	border-radius: 18px;
+	margin-top: 20px;
+}
+
+#choose section.list ul li {
+	background: #ddc7bb;
+	width: 21%;
+	border-radius: 15px;
+	padding: 10px 22px;
+}
+
+
+#choose section.list ul li div.logo {
+	padding: 15px;
+	background: #fbf5f1;
+	width: 25%;
+	border-radius: 5px;
+	margin-bottom: 20px;
+	margin-top: 20px;
+
+}
+
+#choose section.list ul li div.logo img {
+	display: block;
+	width: 100%;
+
+
+
+}
+
+#choose section.list ul li h3 {
+	width: 275px;
+	font-weight: 700;
+	font-size: 18px;
+	line-height: 100%;
+	font-family: 'Bold';
+	margin-bottom: 20px;
+}
+
+#choose section.list ul li p {
+	margin-top: 20px;
+	font-weight: 600;
+	font-family: 'SemiBold';
+	font-size: 16px;
+	line-height: 130%;
+	width: 100%;
+}
+
+#popular {
+	padding: 60px 40px;
+}
+
+#popular section.head {}
+
+#popular section.head h2 {
+	text-align: center;
+	font-weight: 800;
+	font-size: 40px;
+	font-family: 'ExtraBold';
+	color: #2b1b12;
+	margin-top: 20px;
+}
+
+
+#popular section.main {
+	margin-top: 60px;
+}
+
+#popular section.main ul {
+	display: flex;
+	justify-content: space-around;
+	flex-wrap: wrap;
+}
+
+#popular section.main ul li {
+	background: #ddc7bb;
+	width: 30%;
+	border-radius: 10px;
+	height: 32pc;
+}
+
+#popular section.main ul li div.main {}
+
+#popular section.main ul li div.main img {
+	width: 100%;
+	height: 354px;
+	border-radius: 10px 10px 0 0;
+}
+
+#popular section.main ul li div.cali {
+
+	border-radius: 10px;
+
+}
+
+#popular section.main ul li div.cali div.items {
+	display: flex;
+	justify-content: left;
+	margin-left: 36px;
+}
+
+#popular section.main ul li div.cali div.items img {
+	width: 24px;
+	margin-right: 5px;
+	color: #000;
+}
+
+#popular section.main ul li div.cali div.items small {
+	font-weight: 700;
+	font-size: 20px;
+	font-family: 'Bold';
+
+}
+
+#popular section.main ul li div.cali div.items1 {
+	display: flex;
+	justify-content: space-around;
+	margin-top: 20px;
+	text-align: center;
+}
+
+#popular section.main ul li div.cali div.items1 div.room {
+	display: flex;
+	align-items: center;
+}
+
+
+#popular section.main ul li div.cali div.items1 div.room img {
+	background: #fff;
+	border-radius: 4px;
+}
+
+#popular section.main ul li div.cali div.items1 div.room small {
+	font-size: 14px;
+	font-family: 'SemiBold';
+	font-weight: 600;
+	color: #2b1b12;
+	/* margin-right: 15px; */
+
+}
+
+#popular section.main ul li div.cali div.items1 div.rm {
+	display: flex;
+	align-items: center;
+	margin-right: 119px;
+}
+
+#popular section.main ul li div.cali div.items1 div.rm img {
+	background: #fff;
+	border-radius: 5px;
+
+
+}
+
+#popular section.main ul li div.cali div.items1 div.rm small {
+	font-size: 14px;
+	font-family: 'SemiBold';
+	font-weight: 600;
+	color: #2b1b12;
+	/* margin-right: 15px; */
+}
+
+
+#popular section.main ul li div.cali div.items3 {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	margin-top: 20px;
+}
+
+#popular section.main ul li div.cali div.items3 a.button {
+	color: #fff;
+	/* font-size: 19px; */
+	background: #2B1B12;
+	padding: 11px 47px;
+	display: inline-block;
+	border-radius: 8px;
+
+}
+
+#popular section.main ul li div.cali div.items3 small {
+	font-weight: 600;
+	font-family: 'Bold';
+	font-size: 22px;
+	color: #4f3527;
+	text-align: center;
+}
+
+#popular section.main ul li div.cali div.items3 small {
+	margin-right: 51px;
+}
+
+#about {
+	padding: 60px 40px;
+	background: #fef7f2;
+	margin-bottom: 50px;
+	margin-top: 5%;
+}
+
+#about section.top {
+	margin: 0 auto;
+	margin-bottom: 50px;
+}
+
+#about section.top h2 {
+	text-align: center;
+	width: 30%;
+	margin: 0 auto;
+	font-weight: 800;
+	font-size: 40px;
+	font-family: 'ExtraBold';
+	color: #2b1b12;
+
+}
+
+#about section.bottom {}
+
+#about section.bottom ul {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+
+}
+
+#about section.bottom ul li {
+	width: 29%;
+	background: #ddc7bb;
+	border-radius: 12px;
+	position: relative;
+	height: 437px;
+
+}
+
+#about section.bottom ul li img.logo {
+	display: block;
+	width: 100%;
+	margin: 0 auto;
+	border-radius: 12px 12px 0 0;
+	margin-bottom: 20px;
+}
+
+#about section.bottom ul li div.sann {
+	display: flex;
+	align-items: center;
+}
+
+#about section.bottom ul li div.sann div.left {}
+
+#about section.bottom ul li div.sann div.left img {
+	display: block;
+	width: 100%;
+	margin-left: 10px;
+	border-radius: 50px;
+}
+
+#about section.bottom ul li div.sann div.right {
+	margin-left: 30px;
+}
+
+#about section.bottom ul li div.sann div.right h4 {
+	color: #2b1b12;
+	font-weight: 700;
+	font-size: 20px;
+	font-family: 'Bold';
+}
+
+#about section.bottom ul li div.sann div.right h5 {
+	color: #2b1b12;
+	font-weight: 600;
+	font-size: 16px;
+	font-family: 'SemiBold';
+
+}
+
+#about section.bottom ul li p {
+	width: 89%;
+	margin: 0 auto;
+	font-weight: 600;
+	font-family: 'SemiBold';
+	font-size: 16px;
+	color: #4F3527;
+	margin-top: 20px;
+}
+
+#about section.bottom ul li img.star {
+	position: absolute;
+	top: 248px;
+	right: 28px;
+	width: 14%;
+
+}
+
+#about section.bottom div.icon {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	padding: 60px 0;
+	width: 20%;
+	margin: 0 auto;
+
+}
+
+#about section.bottom div.icon div.left {
+	background: #000;
+	border-radius: 50px;
+	width: 90px;
+	height: 90px;
+}
+
+#about section.bottom div.icon div.left img {
+	padding: 32px 37px;
+	width: 100%;
+}
+
+#about section.bottom div.icon div.right {
+	background: #000;
+	border-radius: 50px;
+	width: 90px;
+	height: 90px;
+}
+
+#about section.bottom div.icon div.right img {
+	padding: 32px 37px;
+	width: 100%;
+}
+
+#help {
+	padding: 60px 0;
+}
+
+#help section.wrapper {}
+
+#help section.main {}
+
+#help section.main section.heading {}
+
+#help section.main section.heading h2 {
+	text-align: center;
+	font-weight: 800;
+	font-family: 'ExtraBold';
+	font-size: 40px;
+	width: 41%;
+	margin: 0 auto;
+	color: #2b1b12;
+}
+
+
+#help section.main div.small {
+	display: flex;
+	justify-content: center;
+	margin: 0 auto;
+	margin-top: 34px;
+
+}
+
+#help section.main div.small div.left {
+	display: flex;
+	align-items: center;
+	margin-right: 20px;
+
+}
+
+#help section.main div.small div.left img {
+	margin-right: 10px;
+}
+
+#help section.main div.small div.left p {
+	font-weight: 700;
+	font-family: 'Bold';
+	font-size: 18px;
+	color: #543e32;
+}
+
+#help section.main div.small div.right {
+	display: flex;
+	align-items: center;
+
+}
+
+#help section.main div.small div.right img {
+	margin-right: 10px;
+}
+
+#help section.main div.small div.right p {
+	font-weight: 700;
+	font-family: 'Bold';
+	font-size: 18px;
+	color: #543e32;
+}
+
+#help section.main div.form {
+
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+
+}
+
+#help section.main div.form div.logos {
+	display: flex;
+	align-items: center;
+	width: 35%;
+	text-align: center;
+	background: #DDC7BB;
+	padding: 13px 7px;
+	border-radius: 8px;
+	margin-top: 20px;
+}
+
+
+
+#help section.main div.form div.logos form {}
+
+#help section.main div.form div.logos img.ligo {
+	display: block;
+	width: 5%;
+	margin-left: 10px;
+}
+
+
+
+
+#help section.main div.form div.logos form input[type="email"] {
+	width: 140%;
+	display: block;
+	margin-left: 20px;
+	height: 32px;
+}
+
+#help section.main div.form div.logos form input[type="email"]::placeholder {
+	font-weight: 600;
+	font-family: 'SemiBold';
+	font-size: 18px;
+	width: 100%;
+
+
+
+}
+
+#help section.main div.form div.logos div.button {
+	text-align: center;
+	width: 40%;
+}
+
+#help section.main div.form div.button a {
+	color: #fff;
+	font-size: 19px;
+	background: #2B1B12;
+	padding: 16px 46px;
+	display: inline-block;
+	border-radius: 8px;
+	margin-left: 20px;
+	margin-top: 20px;
+}
+
+#foot {
+	padding: 100px 35px;
+	background: #DDC7BB;
+	margin-top: 50px;
+}
+
+#foot footer {}
+
+#foot footer ul {
+	display: flex;
+	justify-content: space-between;
+
+	flex-wrap: wrap;
+}
+
+#foot footer ul li {
+	width: 18%;
+	display: grid;
+
+}
+
+#foot footer ul li.img {
+	width: 25%;
+	margin-bottom: 108px;
+	color: #140902;
+}
+
+#foot footer ul li.img p {
+	font-family: 'Bold';
+	font-size: 18px;
+	font-weight: 700;
+	width: 73%;
+	color: #4f3527;
+}
+
+
+#foot footer ul li h5 {
+	font-weight: 700;
+	font-size: 22px;
+	font-family: 'Bold';
+	color: #2b1b12;
+}
+
+#foot footer ul li a {
+	font-size: 18px;
+	width: 100%;
+	font-weight: 700;
+	font-family: 'Bold';
+	color: #4f3527;
+	padding: 10px 2px;
+}
+
+#foot footer ul li a.btn {
+	width: 70%;
+}
+
+#foot footer ul li div.insta {
+	display: flex;
+	margin-left: -30px;
+}
+
+#foot footer ul li div.insta img {
+	width: 12%;
+	display: block;
+	height: 74px;
+}
+
+#foot footer ul li div.insta a {
+	width: 10%;
+	margin-left: 12px;
+	margin-top: 16px;
+
+}
+
+/* responsive */
+@media(max-width:1200px) {
+	#main header nav img {
+		width: 10%;
+		margin-right: 20px;
+	}
+
+	#main header nav a.button {
+
+		padding: 9px 26px;
+
+		width: 52%;
+		height: 41px;
+	}
+
+	#main section.spot div.left h1 {
+		font-weight: 500;
+		font-size: 53px;
+		width: 84%;
+	}
+
+	#main section.spot div.left p {
+		margin-top: 22px;
+		font-size: 18px;
+		font-weight: 700;
+		width: 75%;
+	}
+
+	#search {
+		position: absolute;
+		width: 97% 1164px;
+		margin-top: -50px;
+		top: 626px;
+		padding: 7px 105px 130px 116px;
+	}
+
+	#main {
+		height: 75vh;
+	}
+
+	#dream section.dream div.left {
+		width: 49%;
+	}
+
+	#dream section.dream div.right h2 {
+		font-size: 30px;
+		font-family: 'ExtraBold';
+		width: 73%;
+	}
+
+	#dream section.dream div.right p {
+
+		font-size: 16px;
+		margin-top: 1px;
+		line-height: 160%;
+		width: 47%;
+		letter-spacing: 0%;
+		font-family: 'Bold';
+		width: 76%;
+	}
+
+	#dream .dream .right .box ul {
+		margin-top: 20px;
+		display: flex;
+		justify-content: space-between;
+		width: 60%;
+	}
+
+	#dream .dream .right .box ul li {
+		width: 12%;
+	}
+
+	#dream .dream .right .box ul li h2 {
+		color: #4f3527;
+		font-family: 'Bold';
+		font-size: 36px;
+	}
+
+	#dream section.dream div.right {
+		width: 49%;
+		margin-top: 123px;
+	}
+
+	#dream {
+		padding: 46px 40px;
+		width: 100%;
+	}
+
+	#choose {
+		padding: 74px 40px;
+		width: 83%;
+	}
+
+	#choose section.list ul li div.logo {
+		padding: 3px;
+		background: #fbf5f1;
+		width: 23%;
+		border-radius: 5px;
+		margin-bottom: 21px;
+		margin-top: 22px;
+	}
+
+	#choose section.list ul li {
+
+		width: 23%;
+	}
+
+	#choose section.list ul {
+
+		display: flex;
+		justify-content: space-between;
+		margin-top: 20px;
+		width: 123%;
+	}
+
+	#choose section.list ul li h3 {
+		width: 118%;
+
+		font-size: 15px;
+	}
+
+	#popular section.main ul {
+
+
+		width: 100%;
+	}
+
+	#popular section.main ul li div.cali div.items small {
+		font-size: 15px;
+	}
+
+	#popular section.main ul li div.cali div.items1 div.rm {
+
+		margin-right: 35px;
+	}
+
+	#popular section.main ul li div.cali div.items3 a.button {
+
+		padding: 3px 29px 7px 10px;
+	}
+
+	#popular section.main ul li div.cali div.items3 a.button {
+		padding: 3px 29px 7px 10px;
+	}
+
+	#popular section.main ul li div.cali div.items3 a.button {
+		padding: 3px 29px 7px 10px;
+	}
+
+	#popular section.main ul li div.cali div.items3 a.button {
+
+
+		color: #fff;
+		background: #2B1B12;
+		width: 32%;
+		border-radius: 9px;
+		height: 39px;
+		margin-top: 12px;
+		padding: 10px 12px;
+	}
+
+	#about section.bottom div.icon {
+
+		display: none;
+	}
+
+	#about section.bottom ul {
+
+		display: flex;
+		justify-content: space-between;
+		width: 100%;
+
+	}
+
+	#about section.bottom ul li img.star {
+		position: absolute;
+		top: 48%;
+		right: 25px;
+		width: 15%;
+	}
+
+	#about section.bottom ul li div.sann div.left img {
+		display: block;
+		width: 88%;
+	}
+
+	#about section.bottom div.icon {
+		margin: -29px 265px;
+
+	}
+
+	#about section.bottom ul li p {
+		width: 81%;
+		font-weight: 17px;
+	}
+
+	#about section.top h2 {
+		width: 40%;
+	}
+
+	#foot footer ul {
+
+		display: flex;
+		justify-content: space-between;
+
+
+	}
+
+	#foot footer ul li.img p {
+		width: 81%;
+	}
+}
+
+@media (max-width: 980px) {
+	#main header nav a.button {
+		padding: 10px 14px;
+		margin-top: 0px;
+
+	}
+
+	#main header nav img {
+
+		display: none;
+	}
+
+
+	#main section.spot div.left h1 {
+		font-weight: 500;
+		font-size: 40px;
+		width: 100%;
+	}
+
+	#main section.spot div.left p {
+		width: 90%;
+	}
+
+	#main section.spot div.right img {
+		width: 106%;
+		display: block;
+		margin-top: -31px;
+	}
+
+	#search {
+		top: 526px;
+		padding: 0px 9px 141px 0px;
+		width: 100%;
+	}
+
+	#main {
+		height: 60vh
+	}
+
+	a.button {
+		margin-top: 35px;
+		padding: 14px 48px
+	}
+
+	#main header ul li {
+		width: 1%;
+	}
+
+	#search .search-bar button {
+		padding: 13px 43px;
+	}
+
+	#dream {
+		width: 100%;
+	}
+
+	#dream section.dream div.left {
+		width: 40%;
+	}
+
+	#dream section.dream div.right h2 {
+		width: 110%;
+	}
+
+	#dream section.dream div.right p {
+		width: 115%;
+		margin-top: 10px;
+	}
+
+	#dream .dream .right .box ul {
+		width: 100%;
+	}
+
+	#choose section.list ul li {
+
+		width: 36%;
+		margin-left: 78px;
+	}
+
+	#choose section.list ul li p {
+		width: 101%;
+	}
+
+	#choose section.list ul li div.logo {
+		width: 33%;
+	}
+
+	#popular section.main ul li div.cali div.items3 a.button {
+		padding: 12px 10px;
+	}
+
+	#popular section.main ul li div.cali div.items3 small {
+		margin-right: 19px;
+	}
+
+	#about section.top h2 {
+		width: 49%;
+	}
+
+	#about section.bottom ul li div.sann div.left img {
+		display: block;
+		width: 110%;
+	}
+
+	#help section.main {
+		width: 83%;
+	}
+
+	#about section.bottom ul li img.star {
+		position: absolute;
+		top: 194px;
+		right: 14px;
+		width: 20%;
+	}
+
+	#about section.bottom ul li p {
+		width: 90%;
+	}
+
+	#help section.main section.heading h2 {
+		width: 70%;
+
+	}
+
+	#foot footer ul {
+		width: 100%;
+	}
+
+
+	#about section.bottom div.icon {
+		display: none;
+	}
+
+	#dream section.dream div.right {
+		width: 30%;
+	}
+
+	#main header nav {
+		justify-content: center;
+	}
+
+	#main header ul {
+		width: 46%;
+	}
+
+
+
+	#main section.spot div.right img {
+		margin-left: -16px;
+	}
+
+	#main section.spot div.left h1 {
+		font-size: 31px;
+	}
+
+	#main section.spot div.left p {
+		width: 100%;
+	}
+
+	#dream section.dream div.left img {
+
+		width: 400px;
+		height: 26pc;
+	}
+
+	#choose section.home p {
+		width: 513px;
+	}
+
+	#popular section.main ul li {
+
+		width: 31%;
+		height: 30pc;
+
+
+	}
+
+	#popular section.main ul li div.main img {
+
+		height: 280px;
+
+	}
+
+	#help section.main div.form div.logos {
+		width: 69%;
+	}
+
+	#help section.main section.heading h2 {
+		width: 93%;
+	}
+
+	#help section.main {
+		width: 100%;
+	}
+
+}
+
+@media (max-width: 768px) {
+	    #main header nav a.button {
+        width: 67%;
+        padding: 10px 10px;
+    
+    }
+	    #search {
+       
+        display: none;
+    }
+	    #dream section.dream div.left {
+        width: 100%;
+    }
+	    #dream section.dream div.left img {
+        width: 100%;
+
+    }
+	    #dream section.dream div.right {
+        width: 100%;
+    }
+	    #popular section.main ul li {
+        width: 48%;
+        height: 29pc;
+        margin-bottom: 20px;
+    }
+	#about section.bottom ul li {
+    width: 45%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+   
+}
+    #dream section.dream div.right p {
+        width: 90%;
+        
+    }
+	#foot footer ul li {
+    width: 30%;
+    margin: 0 auto;
+    margin-bottom: 23px;
+}
+    #about section.bottom ul li img.star {
+        top: 204px;
+        width: 18%;
+    }
+}
+
+
+@media (max-width: 640px) {
+	    #main header nav a.button {
+        display: none;
+    }
+	    #main header ul {
+        width: 50%;
+        margin-left: 100px;
+    }
+	    #choose section.list ul li {
+        width: 75%;
+        margin-left: 78px;
+    }
+	    #about section.bottom ul li img.star {
+       
+        display: none;
+    }
+	    #about section.bottom ul li p {
+        width: 75%;
+    }
+
+}
+
+
+ @media (max-width: 480px) {
+		#main section.spot {
+		
+		flex-direction: column; 
+
+}
+#main section.spot div.left {
+	  order: 2;
+    
+}
+#main section.spot div.right {
+      order: 1;
+}
+    #main section.spot div.right img {
+        margin-left: 60px;
+    }
+	    #main {
+        height: 78vh;
+    }
+	#main section.spot div.left a.button {
+    
+    margin-top: 10px;
+    font-size: 18px;
+    
+    padding: 12px 45px;
+   
+    border-radius: 10px;
+}
+    #main section.spot div.left h1 {
+        font-size: 28px;
+    }
+	    #main header ul {
+
+        display: none;
+    }
+	#main header h1 {
+    text-align: center;
+    margin: 0 auto;
+}
+#main header {
+    padding-top: 50px;
+}
+    #choose section.home p {
+                width: 300px;
+    }
+	    #choose {
+       
+        margin: 0 auto;
+    }
+	#choose section.home h2 {
+    
+    font-size: 33px;
+	}
+	    #choose section.list ul li {
+        width: 90%;
+        margin-left: 0px;
+    }
+	    #popular section.main ul li {
+        width: 100%;
+    }
+	    #choose {
+        padding: 8px 40px;
+      
+    }
+	
+#popular section.head h2 {
+   
+    font-size: 35px;
+}
+    #about section.top h2 {
+        width: 100%;
+        font-size: 35px;
+    }
+	    #about section.bottom ul li {
+        width: 96%;
+       
+        margin-bottom: 25px;
+    }
+	    #help section.main section.heading h2 {
+        width: 90%;
+        font-size: 35px;
+    }
+	    #help section.main div.form div.logos {
+        width: 85%;
+    }
+	    #foot footer ul li.img p {
+        width: 100%;
+		margin-top: 20px;
+    }
+	    #foot footer ul li {
+        width: 40%;
+        
+    }
+
+
+
+}
+ @media (max-width: 320px) {
+	   
+	#main section.spot {
+		
+		flex-direction: column; 
+
+}
+#main section.spot div.left {
+	  order: 2;
+    
+}
+#main section.spot div.right {
+      order: 1;
+}
+    #choose section.home p {
+        width: 190px;
+    }
+	    #choose section.home h2 {
+        font-size: 27px;
+    }
+	    #choose section.list ul li {
+        width: 100%;
+        margin-left: 0px;
+    }
+	#help section.main div.form div.logos form input[type="email"] {
+    width: 79%;
+	}
+	#help section.main div.form div.logos img.ligo {
+  
+    width: 10%;
+   
+}
+    #foot footer ul li {
+        width: 100%;
+    }
+	    #help section.main section.heading h2 {
+        width: 56%;
+        font-size: 26px;
+    }
+	    #about section.bottom ul li {
+     
+        height: 30pc;
+    }
+	    #about section.top h2 {
+     
+        font-size: 26px;
+    }
+	    #popular section.main ul {
+        width: 250px;
+    }
+	    #dream .dream .right .box ul li {
+    
+        display: none;
+    }
+	    #dream section.dream div.left img {
+        height: 15pc;
+    }
+	    #main section.spot div.right img {
+        margin-left: 58px;
+        margin-top: 20px;
+    }
+	    #main section.spot div.left h1 {
+              font-size: 20px;
+        width: 100%;
+    }
+    #main section.spot div.left p {
+        width: 300px;
+    }
+
+    #main {
+        height: 70vh;
+    }
+	#main section.spot div.left a.button {
+ 
+    padding: 10px 40px;
+    border-radius: 5px;
+}
+}
+    
